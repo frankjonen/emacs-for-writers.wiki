@@ -1,0 +1,51 @@
+        <table>
+            <thead> 
+                <tr height="30pt"> 
+                    <th width="30%">Coming Up Next</th> 
+                    <th width="30%">Coming Soon</th> 
+                    <th width="30%">Planned</th> 
+                </tr>                 
+            </thead>             
+            <tbody>
+                <tr> 
+                    <td><b>Example Files</b></td>
+                    <td><b>Note Taking</b></td> 
+                    <td><b>Character and Dialogue</b></td> 
+                </tr>                 
+                <tr> 
+                    <td valign="top">Not providing a sample file to try things out wasn't all that shiny to begin with. Next thing I'll add is a proper Examples folder with a working setup. I'll write some documentation up into that file as well. Means it'll take a moment.</td>
+                    <td valign="top">Taking notes needs some attention.</td> 
+                    <td valign="top">A few improvements and additions to better handle dialogue for voice-over    and screenplay snippet</td> 
+                </tr>                 
+                <tr> 
+                    <td valign="top"><b>Show Linked File Workflow</b><br>How to deal with linked documents in one master outline.</td> 
+                    <td valign="top"><b>Organising Notes Within Their Contexts</b><br>Jotting down ideas has to be simple. Finding them even more so. I have some ideas but they have to be tested and simplified to be of prolonged use. Should be automatic. Press a key, start writing.</td> 
+                    <td></td> 
+                </tr>
+                <tr>
+                    <td valign="top"><b>Showcase Nested Document Types</b><br>Putting theory into practice, this is the stuff I mentioned in the main documentation.</td> 
+                    <td valign="top"><b>Global Notes</b><br>The global notes file stays. I use it with a symbolic link to iCloud for capturing ideas on the go.</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td valign="top"><b>Demo Executable Code Within Outline</b><br>Run code that isn't entirely useless for a demo purpose.<br></td> 
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td valign="top"><b>Show Local Dictionary</b><br>Example for <i>local words</i> and a few pointers where to place it.</td> 
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td valign="top"><b>Show Linked Dictionary</b><br>Local words, but from an external file.<br></td> 
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td valign="top"><b>Custom User Dictionary file<br></b>Example file of how to set up a user dictionary that works across document types.</td> 
+                    <td></td>
+                    <td></td>
+                </tr>                 
+            </tbody>
+        </table>
