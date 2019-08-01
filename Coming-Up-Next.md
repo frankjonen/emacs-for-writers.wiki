@@ -4,6 +4,11 @@ I didn't want to do big updates but rather do lots of small ones, but here we ar
 
 ***
 
+## Installer
+I found a good workaround to address the problem with 3rd party licenses (fonts in this case). Both installers are done. One for tech literate users who may want to read through and customise things and one for the average desktop user who just wants to click on something and doesn't really care what happens in the background. That installer is fully transparent as well though. No opaque macOS binary installer, just a set of scripts anyone can read through.
+
+***
+
 ## Pathways
 > Play the entire game before a single line of code is written or asset is created.
 This methodology is so crucial to me that I'm committing time to learn about creating navigation controls for it for future versions.
