@@ -1,6 +1,7 @@
 ***
 
-> **Update on next release**
+# Update on next release
+
 >
 > The next release, *Cronus* slated for v1.5 won't happen. 
 >
