@@ -1,3 +1,25 @@
+***
+
+> **Update on next release**
+>
+> The next release, *Cronus* slated for v1.5 won't happen. 
+>
+> **Why?** I moved from `Spacemacs` to `Doom` and don't have Spacemacs installed anymore for testing.
+>
+> Yesterday I started working on v2.0, *Deimos*. Named both after the events of this year in my personal life and the general 2020-ness we all experienced. 
+>
+> 2.0 will be focused on Doom but should be portable to Spacemacs quite easily. Doom's `config.el` has easy hooks to load `.doom.d` relative config files. *Deimos* will be a single file to be referenced from there. I wanted to set it up like that for a while and with the `.doom.d` setup it all just fell into place for me.
+>
+> **Another change:** I have a Linux laptop now (Pop! OS) so there'll be more focus on getting it right on Linux as well as macOS. Especially when it comes to an installation procedure.
+
+
+***
+
+<p style="text-align:center !important">— ### —</p>
+
+***
+
+
 I didn't want to do big updates but rather do lots of small ones, but here we are. I needed these tools, so here they come. This is what's coming in the next update. I'm doing cleanup on all the parts right now. When I'm doing these for myself I don't have a lot of time to make them nice, they just have to work and produce the right results.
 
 **This update is more geared towards game conception and multi-part story development.**
